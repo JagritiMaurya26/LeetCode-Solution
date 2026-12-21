@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/0387-first-unique-character-in-a-string) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/1704-determine-if-string-halves-are-alike) |
 ## Queue
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/0387-first-unique-character-in-a-string) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/JagritiMaurya26/LeetCode-Solution/tree/master/1704-determine-if-string-halves-are-alike) |
 ## Enumeration
 |  |
 | ------- |
